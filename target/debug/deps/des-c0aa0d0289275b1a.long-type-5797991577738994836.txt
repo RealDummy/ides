@@ -1,0 +1,1 @@
+<FlatMap<IterMut<'_, Box<dyn ModelElement>>, Range<Vec<Event>>, {closure@main.rs:67:68}> as IntoIterator>::Item == Event

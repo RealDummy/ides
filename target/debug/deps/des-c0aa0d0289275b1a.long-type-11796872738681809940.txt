@@ -1,0 +1,1 @@
+Map<std::slice::IterMut<'_, Box<(dyn ModelElement + 'static)>>, {closure@src/main.rs:67:63: 67:66}>
